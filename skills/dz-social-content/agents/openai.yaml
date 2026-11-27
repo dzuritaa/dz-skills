@@ -1,0 +1,4 @@
+interface:
+  display_name: "Social Content"
+  short_description: "Create social posts, scripts, and content calendars"
+  default_prompt: "Use $dz-social-content. Turn this source material into a practical social content package for its audience."

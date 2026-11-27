@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dzurita Pixel Art"
+  short_description: "Sprites, íconos, tiles y fondos editables para Godot y Unity"
+  default_prompt: "Usa $dz-pixel-art para crear un set de íconos 16x16 con fuentes editables y exportarlo a Godot."

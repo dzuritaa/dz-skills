@@ -1,0 +1,4 @@
+interface:
+  display_name: "Humanize"
+  short_description: "Write or rewrite prose without AI tells, keeping every claim"
+  default_prompt: "Use $dz-humanize. Rewrite this text so it reads like a person wrote it for its reader, without changing what it says."

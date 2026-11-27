@@ -1,0 +1,4 @@
+interface:
+  display_name: "Marketing Context"
+  short_description: "Ground positioning and voice in project evidence"
+  default_prompt: "Use $dz-marketing-context. Build the marketing context for this project from its existing documents."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Conversion Copy"
+  short_description: "Write credible landing pages, offers, and emails"
+  default_prompt: "Use $dz-conversion-copy. Improve this marketing copy while preserving its voice and verified claims."

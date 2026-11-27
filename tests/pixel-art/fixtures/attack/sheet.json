@@ -1,0 +1,263 @@
+{
+  "frames": [
+    {
+      "duration": 100,
+      "filename": "attack_0",
+      "frame": {
+        "h": 40,
+        "w": 56,
+        "x": 1,
+        "y": 1
+      },
+      "pivot": [
+        24,
+        38
+      ],
+      "rotated": false,
+      "sourceSize": {
+        "h": 40,
+        "w": 56
+      },
+      "spriteSourceSize": {
+        "h": 40,
+        "w": 56,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 160,
+      "filename": "attack_1",
+      "frame": {
+        "h": 40,
+        "w": 56,
+        "x": 58,
+        "y": 1
+      },
+      "pivot": [
+        24,
+        38
+      ],
+      "rotated": false,
+      "sourceSize": {
+        "h": 40,
+        "w": 56
+      },
+      "spriteSourceSize": {
+        "h": 40,
+        "w": 56,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 50,
+      "filename": "attack_2",
+      "frame": {
+        "h": 40,
+        "w": 56,
+        "x": 115,
+        "y": 1
+      },
+      "pivot": [
+        24,
+        38
+      ],
+      "rotated": false,
+      "sourceSize": {
+        "h": 40,
+        "w": 56
+      },
+      "spriteSourceSize": {
+        "h": 40,
+        "w": 56,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 110,
+      "filename": "attack_3",
+      "frame": {
+        "h": 40,
+        "w": 56,
+        "x": 172,
+        "y": 1
+      },
+      "pivot": [
+        24,
+        38
+      ],
+      "rotated": false,
+      "sourceSize": {
+        "h": 40,
+        "w": 56
+      },
+      "spriteSourceSize": {
+        "h": 40,
+        "w": 56,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 120,
+      "filename": "attack_4",
+      "frame": {
+        "h": 40,
+        "w": 56,
+        "x": 1,
+        "y": 42
+      },
+      "pivot": [
+        24,
+        38
+      ],
+      "rotated": false,
+      "sourceSize": {
+        "h": 40,
+        "w": 56
+      },
+      "spriteSourceSize": {
+        "h": 40,
+        "w": 56,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 90,
+      "filename": "attack_5",
+      "frame": {
+        "h": 40,
+        "w": 56,
+        "x": 58,
+        "y": 42
+      },
+      "pivot": [
+        24,
+        38
+      ],
+      "rotated": false,
+      "sourceSize": {
+        "h": 40,
+        "w": 56
+      },
+      "spriteSourceSize": {
+        "h": 40,
+        "w": 56,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 150,
+      "filename": "attack_6",
+      "frame": {
+        "h": 40,
+        "w": 56,
+        "x": 115,
+        "y": 42
+      },
+      "pivot": [
+        24,
+        38
+      ],
+      "rotated": false,
+      "sourceSize": {
+        "h": 40,
+        "w": 56
+      },
+      "spriteSourceSize": {
+        "h": 40,
+        "w": 56,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    }
+  ],
+  "meta": {
+    "alpha_mode": "binary",
+    "app": "dz-pixel-art",
+    "display_scale": 4,
+    "frameTags": [
+      {
+        "direction": "forward",
+        "from": 0,
+        "loop": false,
+        "name": "attack",
+        "to": 6
+      }
+    ],
+    "gifs": [
+      {
+        "background": null,
+        "durations": [
+          100,
+          160,
+          50,
+          110,
+          120,
+          90,
+          150
+        ],
+        "file": "animation.gif",
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "loop": false,
+        "tag": "attack"
+      }
+    ],
+    "image": "sheet.png",
+    "max_colors": 18,
+    "palette": [
+      "#181425",
+      "#262b44",
+      "#2b4f9e",
+      "#4a82d6",
+      "#9fd4ff",
+      "#5a6988",
+      "#c0cbdc",
+      "#ffffff",
+      "#a22633",
+      "#e43b44",
+      "#feae34",
+      "#c46a2a",
+      "#733e39",
+      "#3f2832",
+      "#b86f50",
+      "#265c42",
+      "#3e8948",
+      "#63c74d"
+    ],
+    "preview": {
+      "columns": 4,
+      "file": "preview.png"
+    },
+    "review": {
+      "file": "review.png"
+    },
+    "scale": "1",
+    "size": {
+      "h": 83,
+      "w": 229
+    },
+    "source": "source.json",
+    "usage": "sprite",
+    "version": 2
+  }
+}

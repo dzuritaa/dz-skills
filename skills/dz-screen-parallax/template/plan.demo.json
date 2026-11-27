@@ -1,0 +1,74 @@
+{
+  "title": "Demo",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "background": "#10131f",
+  "fonts": [],
+  "look": { "grain": 0.07, "vignette": 0.7, "caption": { "font": "DejaVu Sans, Arial, sans-serif", "color": "#f4efe4", "size": 84, "y": 900, "shade": "6,8,16" } },
+  "shots": {
+    "demo": {
+      "src": "shots/demo.png",
+      "layers": [
+        { "name": "topbar", "box": [0, 0, 1920, 72], "kind": "rect" },
+        { "name": "title", "box": [110, 330, 760, 510], "kind": "text", "threshold": 90 },
+        { "name": "subtitle", "box": [110, 515, 640, 590], "kind": "text", "threshold": 90 },
+        { "name": "card1", "radius": 20, "box": [1178, 158, 1802, 422], "kind": "rect" },
+        { "name": "card2", "radius": 20, "box": [1178, 458, 1802, 722], "kind": "rect" },
+        { "name": "card3", "radius": 20, "box": [1178, 758, 1802, 962], "kind": "rect" }
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "name": "reveal",
+      "dur": 120,
+      "camera": {
+        "x": [[0, -80], [120, 40]],
+        "z": [[0, 520], [50, 60, "out"], [120, 140]],
+        "rx": [[0, 12], [60, 4]],
+        "ry": [[0, -4], [120, 3]]
+      },
+      "elements": [
+        { "type": "backdrop", "shot": "demo", "z": -300 },
+        { "type": "fog", "z": -150, "opacity": 0.18, "seed": 1, "filter": "hue-rotate(190deg) saturate(0.6)" },
+        { "type": "layer", "shot": "demo", "name": "topbar", "z": 90, "opacity": [[0, 0], [20, 1]] },
+        { "type": "layer", "shot": "demo", "name": "title", "z": 200, "opacity": [[10, 0], [35, 1]], "blur": [[10, 10], [35, 0]] },
+        { "type": "layer", "shot": "demo", "name": "subtitle", "z": 160, "opacity": [[25, 0], [50, 1]] },
+        { "type": "layer", "shot": "demo", "name": "card1", "z": 140, "opacity": [[30, 0], [50, 1]], "ty": [[30, -70], [60, 0, "out"]] },
+        { "type": "layer", "shot": "demo", "name": "card2", "z": 170, "opacity": [[42, 0], [62, 1]], "ty": [[42, -70], [72, 0, "out"]] },
+        { "type": "layer", "shot": "demo", "name": "card3", "z": 200, "opacity": [[54, 0], [74, 1]], "ty": [[54, -70], [84, 0, "out"]] },
+        { "type": "dust", "count": 40, "seed": "d", "color": "190,210,255" },
+        { "type": "fog", "z": 300, "opacity": 0.1, "seed": 0, "speed": 1 }
+      ],
+      "overlays": [{ "type": "lamp", "x": "70%", "y": "20%", "color": "140,170,255", "power": 0.16, "flicker": 0 }]
+    },
+    {
+      "name": "focus-card",
+      "dur": 110,
+      "overlap": 30,
+      "fadeIn": 20,
+      "enter": { "type": "smoke", "half": 18, "peak": 0.6, "seed": 2, "filter": "hue-rotate(190deg) saturate(0.4) brightness(0.8)" },
+      "camera": {
+        "x": [[0, { "focus": [1490, 590, 170] }], [110, { "focus": [1440, 590, 170] }]],
+        "y": [[0, { "focus": [1490, 590, 170] }]],
+        "z": [[0, 700], [60, 520, "out"], [110, 560]],
+        "ry": [[0, -6], [110, 2]]
+      },
+      "elements": [
+        { "type": "backdrop", "shot": "demo", "z": -300, "filter": "brightness(0.6) blur(2px)" },
+        { "type": "layer", "shot": "demo", "name": "card1", "z": 60, "opacity": 0.5 },
+        { "type": "layer", "shot": "demo", "name": "card3", "z": 60, "opacity": 0.5 },
+        {
+          "type": "layer", "shot": "demo", "name": "card2", "z": 170, "ry": [[0, -25], [60, 0, "out"]],
+          "marks": [{ "type": "glow", "x": 1208, "y": 498, "w": 300, "h": 30, "color": "255,150,110" }]
+        },
+        { "type": "dust", "count": 30, "seed": "e", "color": "190,210,255", "zMin": 0, "zMax": 900 }
+      ],
+      "overlays": [
+        { "type": "caption", "text": "One flat screenshot.", "start": 25, "end": 105 },
+        { "type": "black", "opacity": [[85, 0], [110, 1]] }
+      ]
+    }
+  ]
+}

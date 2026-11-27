@@ -1,0 +1,4 @@
+interface:
+  display_name: "Campaign Launch"
+  short_description: "Plan campaigns with realistic assets and milestones"
+  default_prompt: "Use $dz-campaign-launch. Build an executable campaign plan from this project’s audience, offer, and capacity."

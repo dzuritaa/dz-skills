@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dzurita Screen Parallax"
+  short_description: "Convierte capturas de un juego, web o app en un video parallax 2.5D con Remotion"
+  default_prompt: "Usa $dz-screen-parallax para hacer un teaser de 30 s con capturas del juego, en capas con profundidad, humo y cámara."

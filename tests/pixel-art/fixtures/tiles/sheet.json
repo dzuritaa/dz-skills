@@ -1,0 +1,255 @@
+{
+  "frames": [
+    {
+      "duration": 100,
+      "filename": "ground",
+      "frame": {
+        "h": 16,
+        "w": 16,
+        "x": 1,
+        "y": 1
+      },
+      "pivot": [
+        0,
+        0
+      ],
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 16
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 100,
+      "filename": "ground_b",
+      "frame": {
+        "h": 16,
+        "w": 16,
+        "x": 18,
+        "y": 1
+      },
+      "pivot": [
+        0,
+        0
+      ],
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 16
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 100,
+      "filename": "dirt_a",
+      "frame": {
+        "h": 16,
+        "w": 16,
+        "x": 35,
+        "y": 1
+      },
+      "pivot": [
+        0,
+        0
+      ],
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 16
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 100,
+      "filename": "dirt_b",
+      "frame": {
+        "h": 16,
+        "w": 16,
+        "x": 52,
+        "y": 1
+      },
+      "pivot": [
+        0,
+        0
+      ],
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 16
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 100,
+      "filename": "ground_c",
+      "frame": {
+        "h": 16,
+        "w": 16,
+        "x": 1,
+        "y": 18
+      },
+      "pivot": [
+        0,
+        0
+      ],
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 16
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 100,
+      "filename": "dirt_c",
+      "frame": {
+        "h": 16,
+        "w": 16,
+        "x": 18,
+        "y": 18
+      },
+      "pivot": [
+        0,
+        0
+      ],
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 16
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 100,
+      "filename": "stone",
+      "frame": {
+        "h": 16,
+        "w": 16,
+        "x": 35,
+        "y": 18
+      },
+      "pivot": [
+        0,
+        0
+      ],
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 16
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 100,
+      "filename": "stone_b",
+      "frame": {
+        "h": 16,
+        "w": 16,
+        "x": 52,
+        "y": 18
+      },
+      "pivot": [
+        0,
+        0
+      ],
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 16
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    }
+  ],
+  "meta": {
+    "alpha_mode": "binary",
+    "app": "dz-pixel-art",
+    "display_scale": 4,
+    "frameTags": [],
+    "image": "sheet.png",
+    "max_colors": 18,
+    "palette": [
+      "#181425",
+      "#262b44",
+      "#2b4f9e",
+      "#4a82d6",
+      "#9fd4ff",
+      "#5a6988",
+      "#c0cbdc",
+      "#ffffff",
+      "#a22633",
+      "#e43b44",
+      "#feae34",
+      "#c46a2a",
+      "#733e39",
+      "#3f2832",
+      "#b86f50",
+      "#265c42",
+      "#3e8948",
+      "#63c74d"
+    ],
+    "preview": {
+      "columns": 4,
+      "file": "preview.png"
+    },
+    "review": {
+      "file": "review.png"
+    },
+    "scale": "1",
+    "size": {
+      "h": 35,
+      "w": 69
+    },
+    "source": "source.json",
+    "usage": "tile",
+    "version": 2
+  }
+}

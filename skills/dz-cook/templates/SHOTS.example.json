@@ -1,0 +1,44 @@
+{
+  "shots": [
+    {
+      "id": "S01",
+      "ref": "ref/inicio-desktop.png",
+      "route": "/",
+      "viewport": [1440, 900],
+      "steps": [],
+      "take": "hero composition, type scale, band rhythm",
+      "watch": "headline wrap between 1280 and 1440"
+    },
+    {
+      "id": "S02",
+      "ref": "ref/inicio-movil.png",
+      "route": "/",
+      "viewport": [390, 844],
+      "steps": [],
+      "take": "stacking order and tap targets",
+      "watch": "horizontal overflow from wide cards"
+    },
+    {
+      "id": "S03",
+      "ref": null,
+      "route": "/escuela/",
+      "viewport": [390, 844],
+      "fullPage": true,
+      "steps": [{"scroll": "bottom"}],
+      "take": "mobile shot without a reference: judged against S01-S02 and the identity",
+      "watch": "footer contrast"
+    }
+  ],
+  "flows": [
+    {
+      "id": "F01",
+      "route": "/escuela/",
+      "viewport": [1440, 900],
+      "steps": [
+        {"fill": ["#id_email", "cook-test@example.com"]},
+        {"click": "form button[type=submit]"},
+        {"expectText": "Gracias"}
+      ]
+    }
+  ]
+}

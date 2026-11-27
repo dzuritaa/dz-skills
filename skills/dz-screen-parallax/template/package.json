@@ -1,0 +1,13 @@
+{
+  "name": "screen-parallax-video",
+  "private": true,
+  "description": "2.5D parallax video from screenshots (dz-screen-parallax). node_modules is a symlink to a shared Remotion runtime.",
+  "scripts": {
+    "layers": "python3 -I tools/make_layers.py . && python3 -I tools/make_fog.py public/layers",
+    "check": "python3 -I tools/check_plan.py .",
+    "lint": "tsc --noEmit",
+    "studio": "remotion studio",
+    "draft": "remotion render Video out/draft.mp4 --scale=0.5 --jpeg-quality=70",
+    "render": "remotion render Video out/video.mp4 --crf=18"
+  }
+}

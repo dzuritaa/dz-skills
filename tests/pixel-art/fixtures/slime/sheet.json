@@ -1,0 +1,179 @@
+{
+  "frames": [
+    {
+      "duration": 220,
+      "filename": "idle_0",
+      "frame": {
+        "h": 32,
+        "w": 32,
+        "x": 1,
+        "y": 1
+      },
+      "pivot": [
+        16,
+        30
+      ],
+      "rotated": false,
+      "sourceSize": {
+        "h": 32,
+        "w": 32
+      },
+      "spriteSourceSize": {
+        "h": 32,
+        "w": 32,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 160,
+      "filename": "idle_1",
+      "frame": {
+        "h": 32,
+        "w": 32,
+        "x": 34,
+        "y": 1
+      },
+      "pivot": [
+        16,
+        30
+      ],
+      "rotated": false,
+      "sourceSize": {
+        "h": 32,
+        "w": 32
+      },
+      "spriteSourceSize": {
+        "h": 32,
+        "w": 32,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 120,
+      "filename": "idle_2",
+      "frame": {
+        "h": 32,
+        "w": 32,
+        "x": 67,
+        "y": 1
+      },
+      "pivot": [
+        16,
+        30
+      ],
+      "rotated": false,
+      "sourceSize": {
+        "h": 32,
+        "w": 32
+      },
+      "spriteSourceSize": {
+        "h": 32,
+        "w": 32,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 180,
+      "filename": "idle_3",
+      "frame": {
+        "h": 32,
+        "w": 32,
+        "x": 100,
+        "y": 1
+      },
+      "pivot": [
+        16,
+        30
+      ],
+      "rotated": false,
+      "sourceSize": {
+        "h": 32,
+        "w": 32
+      },
+      "spriteSourceSize": {
+        "h": 32,
+        "w": 32,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    }
+  ],
+  "meta": {
+    "alpha_mode": "binary",
+    "app": "dz-pixel-art",
+    "display_scale": 4,
+    "frameTags": [
+      {
+        "direction": "forward",
+        "from": 0,
+        "loop": true,
+        "name": "idle",
+        "to": 3
+      }
+    ],
+    "gifs": [
+      {
+        "background": null,
+        "durations": [
+          220,
+          160,
+          120,
+          180
+        ],
+        "file": "animation.gif",
+        "indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "loop": true,
+        "tag": "idle"
+      }
+    ],
+    "image": "sheet.png",
+    "max_colors": 18,
+    "palette": [
+      "#181425",
+      "#262b44",
+      "#2b4f9e",
+      "#4a82d6",
+      "#9fd4ff",
+      "#5a6988",
+      "#c0cbdc",
+      "#ffffff",
+      "#a22633",
+      "#e43b44",
+      "#feae34",
+      "#c46a2a",
+      "#733e39",
+      "#3f2832",
+      "#b86f50",
+      "#265c42",
+      "#3e8948",
+      "#63c74d"
+    ],
+    "preview": {
+      "columns": 4,
+      "file": "preview.png"
+    },
+    "review": {
+      "file": "review.png"
+    },
+    "scale": "1",
+    "size": {
+      "h": 34,
+      "w": 133
+    },
+    "source": "source.json",
+    "usage": "sprite",
+    "version": 2
+  }
+}

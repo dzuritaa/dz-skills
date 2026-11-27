@@ -1,0 +1,4 @@
+interface:
+  display_name: "Marketing Experiments"
+  short_description: "Design tests and interpret marketing evidence"
+  default_prompt: "Use $dz-marketing-experiments. Design or interpret a marketing test with clear metrics and evidence limits."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creator Partnerships"
+  short_description: "Assess partners and prepare collaboration briefs"
+  default_prompt: "Use $dz-creator-partnerships. Prepare a source-backed creator partnership shortlist or brief for this campaign."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Marketing"
+  short_description: "Plan Steam campaigns grounded in actual gameplay"
+  default_prompt: "Use $dz-game-marketing. Prepare the next marketing decision or asset for this game using its current build and design context."

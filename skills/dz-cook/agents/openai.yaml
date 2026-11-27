@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dzurita Cook"
+  short_description: "Itera una web hasta igualar las referencias de ref/, con tests en vivo"
+  default_prompt: "Usa $dz-cook para que la página de inicio iguale las referencias de ref/, con tope de 3h."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Technical Illustration"
+  short_description: "Interactive technical figures with truthful models"
+  default_prompt: "Use $dz-technical-illustration to explain this mechanism with an appropriate SVG figure and verified behavior."
